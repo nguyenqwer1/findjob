@@ -1,0 +1,64 @@
+﻿@model TuyenDungCNTT.Models.ViewModels.Employer.LoginModel
+
+@{
+    ViewBag.Title = "Đăng nhập nhà tuyển dụng";
+    Layout = "~/Areas/NhaTuyenDung/Views/Shared/_LayoutAccount.cshtml";
+}
+
+<div class="main__login">
+    <div class="main__login--container">
+        <!-- Cột bên trái: Hình ảnh -->
+        <div class="main__login--left">
+            <img src="~/Assets/Client/img/employer-login.jpg" alt="Nhà tuyển dụng" />
+        </div>
+
+        <!-- Cột bên phải: Form đăng nhập -->
+        <div class="main__login--right">
+            <div class="main__login--wrapper">
+                <div class="main__login--title">
+                    Đăng Nhập Tài Khoản Nhà Tuyển Dụng
+                </div>
+
+                @using (Html.BeginForm("Index", "Login", FormMethod.Post))
+                {
+                    @Html.AntiForgeryToken()
+                    @Html.ValidationSummary(true, null, new { @class = "error text-danger" })
+
+                    <div class="login__form--input">
+                        @Html.LabelFor(model => model.Email)
+                        @Html.TextBoxFor(model => model.Email, new { @class = "form-control", @placeholder = "Địa Chỉ Email *" })
+                        @Html.ValidationMessageFor(model => model.Email, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="login__form--input">
+                        @Html.LabelFor(model => model.Password)
+                        @Html.PasswordFor(model => model.Password, new { @class = "form-control", @placeholder = "Mật khẩu *" })
+                        @Html.ValidationMessageFor(model => model.Password, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="login__links">
+                        <a href="#">Quên mật khẩu</a>
+
+                    </div>
+
+                    <button class="form__input--submit" type="submit">Đăng Nhập Nhà Tuyển Dụng</button>
+                }
+
+                <div class="main__login--note">
+                    <p>Bạn chưa có tài khoản? <strong>@Html.ActionLink("Đăng ký ngay", "Register", "Login", new { }, new { @id = "link-register" })</strong></p>
+                </div>
+                <div class="divider">Hoặc</div>
+
+                <div class="social-login">
+                    <button class="btn-facebook">Đăng nhập bằng Facebook</button>
+                    <button class="btn-google">Đăng nhập bằng Google</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+

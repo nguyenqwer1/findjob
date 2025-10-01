@@ -1,0 +1,498 @@
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\TuyenDungCNTT.dll.config
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\TuyenDungCNTT.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\TuyenDungCNTT.pdb
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\csc.exe
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\csc.exe.config
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\csc.rsp
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\csi.exe
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\csi.exe.config
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\csi.rsp
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.AppContext.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Collections.Immutable.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Console.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Globalization.Calendars.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.IO.Compression.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Net.Http.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Net.Sockets.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Reflection.Metadata.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.ValueTuple.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\vbc.exe
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\vbc.exe.config
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\vbc.rsp
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe.config
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\Antlr3.Runtime.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\Microsoft.Web.Infrastructure.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\Newtonsoft.Json.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.Helpers.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.Mvc.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.Optimization.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.Razor.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.WebPages.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.WebPages.Razor.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\WebGrease.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.Helpers.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.Mvc.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.Optimization.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.Razor.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.WebPages.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\System.Web.WebPages.Razor.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\Newtonsoft.Json.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\Antlr3.Runtime.pdb
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.AssemblyReference.cache
+D:\Web\ASP.NET MVC\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.CoreCompileInputs.cache
+D:\Web\ASP.NET MVC\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.CopyComplete
+D:\Web\ASP.NET MVC\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.pdb
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\EntityFramework.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\EntityFramework.SqlServer.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\EntityFramework.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\bin\EntityFramework.SqlServer.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\TuyenDungCNTT.dll.config
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\TuyenDungCNTT.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\TuyenDungCNTT.pdb
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csc.exe
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csc.exe.config
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csc.rsp
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csi.exe
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csi.exe.config
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csi.rsp
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.AppContext.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Collections.Immutable.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Console.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Globalization.Calendars.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.Compression.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Net.Http.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Net.Sockets.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Reflection.Metadata.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.ValueTuple.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\vbc.exe
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\vbc.exe.config
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\vbc.rsp
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe.config
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\Antlr3.Runtime.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.SqlServer.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\Microsoft.Web.Infrastructure.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\Newtonsoft.Json.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Helpers.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Mvc.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Optimization.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Razor.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Razor.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\WebGrease.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.SqlServer.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Helpers.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Mvc.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Optimization.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Razor.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Razor.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\Newtonsoft.Json.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\Antlr3.Runtime.pdb
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.CoreCompileInputs.cache
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.CopyComplete
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.dll
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.pdb
+D:\Web\ASP.NET MVC\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.AssemblyReference.cache
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\TuyenDungCNTT.dll.config
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\TuyenDungCNTT.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\TuyenDungCNTT.pdb
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csc.exe
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csc.exe.config
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csc.rsp
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csi.exe
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csi.exe.config
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csi.rsp
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.AppContext.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Collections.Immutable.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Console.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Globalization.Calendars.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.Compression.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Net.Http.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Net.Sockets.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Reflection.Metadata.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.ValueTuple.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\vbc.exe
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\vbc.exe.config
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\vbc.rsp
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe.config
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\Antlr3.Runtime.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.SqlServer.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\Microsoft.Web.Infrastructure.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\Newtonsoft.Json.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Helpers.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Mvc.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Optimization.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Razor.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Razor.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\WebGrease.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.SqlServer.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Helpers.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Mvc.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Optimization.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Razor.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Razor.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\Newtonsoft.Json.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\Antlr3.Runtime.pdb
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.AssemblyReference.cache
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.CoreCompileInputs.cache
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.CopyComplete
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.dll
+D:\Đồ Án\Code\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.pdb
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\TuyenDungCNTT.dll.config
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\TuyenDungCNTT.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\TuyenDungCNTT.pdb
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csc.exe
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csc.exe.config
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csc.rsp
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csi.exe
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csi.exe.config
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\csi.rsp
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.AppContext.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Collections.Immutable.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Console.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Globalization.Calendars.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.Compression.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Net.Http.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Net.Sockets.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Reflection.Metadata.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.ValueTuple.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\vbc.exe
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\vbc.exe.config
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\vbc.rsp
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe.config
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\Antlr3.Runtime.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.SqlServer.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\Microsoft.Web.Infrastructure.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\Newtonsoft.Json.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Helpers.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Mvc.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Optimization.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Razor.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Razor.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\WebGrease.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\EntityFramework.SqlServer.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Helpers.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Mvc.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Optimization.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.Razor.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\System.Web.WebPages.Razor.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\Newtonsoft.Json.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\Antlr3.Runtime.pdb
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.AssemblyReference.cache
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.CoreCompileInputs.cache
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDun.A9E3B2F9.Up2Date
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.dll
+D:\Website tìm việc làm\TuyenDungCNTT\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.pdb
+C:\D_job\TuyenDungCNTT\bin\TuyenDungCNTT.dll.config
+C:\D_job\TuyenDungCNTT\bin\TuyenDungCNTT.dll
+C:\D_job\TuyenDungCNTT\bin\TuyenDungCNTT.pdb
+C:\D_job\TuyenDungCNTT\bin\roslyn\csc.exe
+C:\D_job\TuyenDungCNTT\bin\roslyn\csc.exe.config
+C:\D_job\TuyenDungCNTT\bin\roslyn\csc.rsp
+C:\D_job\TuyenDungCNTT\bin\roslyn\csi.exe
+C:\D_job\TuyenDungCNTT\bin\roslyn\csi.exe.config
+C:\D_job\TuyenDungCNTT\bin\roslyn\csi.rsp
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.Managed.Core.targets
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\D_job\TuyenDungCNTT\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.AppContext.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Collections.Immutable.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Console.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Globalization.Calendars.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.IO.Compression.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Net.Http.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Net.Sockets.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Reflection.Metadata.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.ValueTuple.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Xml.XmlDocument.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\D_job\TuyenDungCNTT\bin\roslyn\vbc.exe
+C:\D_job\TuyenDungCNTT\bin\roslyn\vbc.exe.config
+C:\D_job\TuyenDungCNTT\bin\roslyn\vbc.rsp
+C:\D_job\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe
+C:\D_job\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe.config
+C:\D_job\TuyenDungCNTT\bin\Antlr3.Runtime.dll
+C:\D_job\TuyenDungCNTT\bin\EntityFramework.dll
+C:\D_job\TuyenDungCNTT\bin\EntityFramework.SqlServer.dll
+C:\D_job\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\D_job\TuyenDungCNTT\bin\Microsoft.Web.Infrastructure.dll
+C:\D_job\TuyenDungCNTT\bin\Newtonsoft.Json.dll
+C:\D_job\TuyenDungCNTT\bin\System.Web.Helpers.dll
+C:\D_job\TuyenDungCNTT\bin\System.Web.Mvc.dll
+C:\D_job\TuyenDungCNTT\bin\System.Web.Optimization.dll
+C:\D_job\TuyenDungCNTT\bin\System.Web.Razor.dll
+C:\D_job\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.dll
+C:\D_job\TuyenDungCNTT\bin\System.Web.WebPages.dll
+C:\D_job\TuyenDungCNTT\bin\System.Web.WebPages.Razor.dll
+C:\D_job\TuyenDungCNTT\bin\WebGrease.dll
+C:\D_job\TuyenDungCNTT\bin\EntityFramework.xml
+C:\D_job\TuyenDungCNTT\bin\EntityFramework.SqlServer.xml
+C:\D_job\TuyenDungCNTT\bin\System.Web.Helpers.xml
+C:\D_job\TuyenDungCNTT\bin\System.Web.Mvc.xml
+C:\D_job\TuyenDungCNTT\bin\System.Web.Optimization.xml
+C:\D_job\TuyenDungCNTT\bin\System.Web.Razor.xml
+C:\D_job\TuyenDungCNTT\bin\System.Web.WebPages.xml
+C:\D_job\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.xml
+C:\D_job\TuyenDungCNTT\bin\System.Web.WebPages.Razor.xml
+C:\D_job\TuyenDungCNTT\bin\Newtonsoft.Json.xml
+C:\D_job\TuyenDungCNTT\bin\Antlr3.Runtime.pdb
+C:\D_job\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\D_job\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.AssemblyReference.cache
+C:\D_job\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.CoreCompileInputs.cache
+C:\D_job\TuyenDungCNTT\obj\Debug\TuyenDun.A9E3B2F9.Up2Date
+C:\D_job\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.dll
+C:\D_job\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.pdb
+E:\.net\findjob\TuyenDungCNTT\bin\TuyenDungCNTT.dll.config
+E:\.net\findjob\TuyenDungCNTT\bin\TuyenDungCNTT.dll
+E:\.net\findjob\TuyenDungCNTT\bin\TuyenDungCNTT.pdb
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\csc.exe
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\csc.exe.config
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\csc.rsp
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\csi.exe
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\csi.exe.config
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\csi.rsp
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.Managed.Core.targets
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.AppContext.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Collections.Immutable.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Console.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Globalization.Calendars.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.IO.Compression.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Net.Http.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Net.Sockets.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Reflection.Metadata.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.ValueTuple.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Xml.XmlDocument.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\vbc.exe
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\vbc.exe.config
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\vbc.rsp
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe
+E:\.net\findjob\TuyenDungCNTT\bin\roslyn\VBCSCompiler.exe.config
+E:\.net\findjob\TuyenDungCNTT\bin\Antlr3.Runtime.dll
+E:\.net\findjob\TuyenDungCNTT\bin\EntityFramework.dll
+E:\.net\findjob\TuyenDungCNTT\bin\EntityFramework.SqlServer.dll
+E:\.net\findjob\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\.net\findjob\TuyenDungCNTT\bin\Microsoft.Web.Infrastructure.dll
+E:\.net\findjob\TuyenDungCNTT\bin\Newtonsoft.Json.dll
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.Helpers.dll
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.Mvc.dll
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.Optimization.dll
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.Razor.dll
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.dll
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.WebPages.dll
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.WebPages.Razor.dll
+E:\.net\findjob\TuyenDungCNTT\bin\WebGrease.dll
+E:\.net\findjob\TuyenDungCNTT\bin\EntityFramework.xml
+E:\.net\findjob\TuyenDungCNTT\bin\EntityFramework.SqlServer.xml
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.Helpers.xml
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.Mvc.xml
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.Optimization.xml
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.Razor.xml
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.WebPages.xml
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.WebPages.Deployment.xml
+E:\.net\findjob\TuyenDungCNTT\bin\System.Web.WebPages.Razor.xml
+E:\.net\findjob\TuyenDungCNTT\bin\Newtonsoft.Json.xml
+E:\.net\findjob\TuyenDungCNTT\bin\Antlr3.Runtime.pdb
+E:\.net\findjob\TuyenDungCNTT\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\.net\findjob\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.AssemblyReference.cache
+E:\.net\findjob\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.csproj.CoreCompileInputs.cache
+E:\.net\findjob\TuyenDungCNTT\obj\Debug\TuyenDun.A9E3B2F9.Up2Date
+E:\.net\findjob\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.dll
+E:\.net\findjob\TuyenDungCNTT\obj\Debug\TuyenDungCNTT.pdb

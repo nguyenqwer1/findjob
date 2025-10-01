@@ -1,0 +1,8 @@
+# Ignore Visual Studio temporary files, build results, and cache
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.cache
+*.log

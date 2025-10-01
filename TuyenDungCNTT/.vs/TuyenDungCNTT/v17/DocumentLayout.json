@@ -1,0 +1,1208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\D_job\\TuyenDungCNTT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\D_job\\TuyenDungCNTT\\Images\\Blogs\\2204-P1222321945.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Images\\Blogs\\2204-P1222321945.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\img\\employer\\avatar_1639464398593.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\img\\employer\\avatar_1639464398593.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\img\\employer\\avatar_1625285710869.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\img\\employer\\avatar_1625285710869.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\img\\employer\\avatar_1618804000607.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\img\\employer\\avatar_1618804000607.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\img\\blogs\\blog_3.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\img\\blogs\\blog_3.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\img\\blogs\\blog_1.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\img\\blogs\\blog_1.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\img\\candidate\\cover-default.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\img\\candidate\\cover-default.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\img\\upload_cv.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\img\\upload_cv.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\img\\logo.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\img\\logo.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\img\\create_cv.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\img\\create_cv.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\img\\bg-seccity.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\img\\bg-seccity.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\shared\\_sidebarmenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\shared\\_sidebarmenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\user\\roleassign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\user\\roleassign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\shared\\_layoutmain.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\shared\\_layoutmain.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\admin\\js\\ungviencontroller.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\admin\\js\\ungviencontroller.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\controllers\\ungviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\controllers\\ungviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\ungvien\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\ungvien\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\ungvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\ungvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\admin\\views\\ungvien\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\admin\\views\\ungvien\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\home\\_viewlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\home\\_viewlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\home\\_viewsearch.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\home\\_viewsearch.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\css\\response.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\css\\response.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\recruitment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\recruitment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\home\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\home\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\ungtuyen\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\ungtuyen\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\models\\viewmodels\\tintuyendung\\tintuyendungvmdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:models\\viewmodels\\tintuyendung\\tintuyendungvmdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\models\\viewmodels\\tintuyendung\\tintuyendungvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:models\\viewmodels\\tintuyendung\\tintuyendungvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\models\\viewmodels\\tintuyendung\\tintuyendungsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:models\\viewmodels\\tintuyendung\\tintuyendungsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\models\\viewmodels\\tintuyendung\\tintuyendungvmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:models\\viewmodels\\tintuyendung\\tintuyendungvmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\models\\viewmodels\\tintuyendung\\tintuyendungluu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:models\\viewmodels\\tintuyendung\\tintuyendungluu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\models\\viewmodels\\tintuyendung\\tintuyendungedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:models\\viewmodels\\tintuyendung\\tintuyendungedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\content\\bootstrap-theme.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:content\\bootstrap-theme.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\models\\dao\\tintuyendungdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:models\\dao\\tintuyendungdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\models\\viewmodels\\tintuyendung\\tintuyendungcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:models\\viewmodels\\tintuyendung\\tintuyendungcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\css\\hoso.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\css\\hoso.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\nhatuyendung\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\nhatuyendung\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\css\\nhatuyendung.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\css\\nhatuyendung.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\nhatuyendung\\views\\shared\\_layoutaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\nhatuyendung\\views\\shared\\_layoutaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\nhatuyendung\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\nhatuyendung\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\nhatuyendung\\controllers\\tintuyendungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\nhatuyendung\\controllers\\tintuyendungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\areas\\nhatuyendung\\views\\tintuyendung\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:areas\\nhatuyendung\\views\\tintuyendung\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\home\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\home\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\models\\dao\\baivietdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:models\\dao\\baivietdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\assets\\client\\css\\dangnhap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:assets\\client\\css\\dangnhap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\employer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\employer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|C:\\D_job\\TuyenDungCNTT\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F0FDD33-FDBF-4766-BA9E-009716DC2DEB}|TuyenDungCNTT.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\D_job\\TuyenDungCNTT\\images\\ungvien\\cover-default221236765.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:images\\ungvien\\cover-default221236765.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\D_job\\TuyenDungCNTT\\images\\ungvien\\image_1629191478549225954237221236760.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:images\\ungvien\\image_1629191478549225954237221236760.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\D_job\\TuyenDungCNTT\\images\\ungvien\\logo.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:images\\ungvien\\logo.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\D_job\\TuyenDungCNTT\\images\\nhatuyendung\\bg-seccity220613511.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:images\\nhatuyendung\\bg-seccity220613511.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\D_job\\TuyenDungCNTT\\images\\nhatuyendung\\logo223825242.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:images\\nhatuyendung\\logo223825242.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 37,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{797f5b3d-853a-4854-a9f2-c488bac2661b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "2204-P1222321945.png - PNG [1000x450, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Images\\Blogs\\2204-P1222321945.png",
+              "RelativeDocumentMoniker": "Images\\Blogs\\2204-P1222321945.png",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Images\\Blogs\\2204-P1222321945.png - PNG [1000x450, 24 bit, PNG]",
+              "RelativeToolTip": "Images\\Blogs\\2204-P1222321945.png - PNG [1000x450, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:09:07.472Z",
+              "EditorCaption": " - PNG [1000x450, 24 bit, PNG]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "avatar_1639464398593.png - PNG [1024x1024, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Employer\\avatar_1639464398593.png",
+              "RelativeDocumentMoniker": "Assets\\Client\\img\\Employer\\avatar_1639464398593.png",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Employer\\avatar_1639464398593.png - PNG [1024x1024, 32 bit, PNG]",
+              "RelativeToolTip": "Assets\\Client\\img\\Employer\\avatar_1639464398593.png - PNG [1024x1024, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:07:58.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "blog_3.jpg - Bitmap [1800x1800, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Blogs\\blog_3.jpg",
+              "RelativeDocumentMoniker": "Assets\\Client\\img\\Blogs\\blog_3.jpg",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Blogs\\blog_3.jpg - Bitmap [1800x1800, 24 bit, JPG]",
+              "RelativeToolTip": "Assets\\Client\\img\\Blogs\\blog_3.jpg - Bitmap [1800x1800, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:07:17.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "avatar_1618804000607.png - PNG [640x638, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Employer\\avatar_1618804000607.png",
+              "RelativeDocumentMoniker": "Assets\\Client\\img\\Employer\\avatar_1618804000607.png",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Employer\\avatar_1618804000607.png - PNG [640x638, 32 bit, PNG]",
+              "RelativeToolTip": "Assets\\Client\\img\\Employer\\avatar_1618804000607.png - PNG [640x638, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-01-22T23:50:35.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "avatar_1625285710869.png - PNG [2048x2048, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Employer\\avatar_1625285710869.png",
+              "RelativeDocumentMoniker": "Assets\\Client\\img\\Employer\\avatar_1625285710869.png",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Employer\\avatar_1625285710869.png - PNG [2048x2048, 24 bit, PNG]",
+              "RelativeToolTip": "Assets\\Client\\img\\Employer\\avatar_1625285710869.png - PNG [2048x2048, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-01-22T23:50:37.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "blog_1.jpg - Bitmap [1801x1801, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Blogs\\blog_1.jpg",
+              "RelativeDocumentMoniker": "Assets\\Client\\img\\Blogs\\blog_1.jpg",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Blogs\\blog_1.jpg - Bitmap [1801x1801, 24 bit, JPG]",
+              "RelativeToolTip": "Assets\\Client\\img\\Blogs\\blog_1.jpg - Bitmap [1801x1801, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:07:12.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "cover-default.jpg - Bitmap [512x260, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Candidate\\cover-default.jpg",
+              "RelativeDocumentMoniker": "Assets\\Client\\img\\Candidate\\cover-default.jpg",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\Candidate\\cover-default.jpg - Bitmap [512x260, 24 bit, JPG]",
+              "RelativeToolTip": "Assets\\Client\\img\\Candidate\\cover-default.jpg - Bitmap [512x260, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:07:05.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "upload_cv.png - PNG [218x176, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\upload_cv.png",
+              "RelativeDocumentMoniker": "Assets\\Client\\img\\upload_cv.png",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\upload_cv.png - PNG [218x176, 32 bit, PNG]",
+              "RelativeToolTip": "Assets\\Client\\img\\upload_cv.png - PNG [218x176, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:07:00.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "logo.jpg - Bitmap [600x389, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\logo.jpg",
+              "RelativeDocumentMoniker": "Assets\\Client\\img\\logo.jpg",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\logo.jpg - Bitmap [600x389, 24 bit, JPG]",
+              "RelativeToolTip": "Assets\\Client\\img\\logo.jpg - Bitmap [600x389, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:06:58.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "create_cv.png - PNG [580x403, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\create_cv.png",
+              "RelativeDocumentMoniker": "Assets\\Client\\img\\create_cv.png",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\create_cv.png - PNG [580x403, 32 bit, PNG]",
+              "RelativeToolTip": "Assets\\Client\\img\\create_cv.png - PNG [580x403, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:06:53.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "bg-seccity.jpg - Bitmap [1920x784, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\bg-seccity.jpg",
+              "RelativeDocumentMoniker": "Assets\\Client\\img\\bg-seccity.jpg",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\img\\bg-seccity.jpg - Bitmap [1920x784, 24 bit, JPG]",
+              "RelativeToolTip": "Assets\\Client\\img\\bg-seccity.jpg - Bitmap [1920x784, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:06:47.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "cover-default221236765.jpg - Bitmap [512x260, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Images\\UngVien\\cover-default221236765.jpg",
+              "RelativeDocumentMoniker": "Images\\UngVien\\cover-default221236765.jpg",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Images\\UngVien\\cover-default221236765.jpg - Bitmap [512x260, 24 bit, JPG]",
+              "RelativeToolTip": "Images\\UngVien\\cover-default221236765.jpg - Bitmap [512x260, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:06:01.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "image_1629191478549225954237221236760.jpg - Bitmap [1800x1800, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Images\\UngVien\\image_1629191478549225954237221236760.jpg",
+              "RelativeDocumentMoniker": "Images\\UngVien\\image_1629191478549225954237221236760.jpg",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Images\\UngVien\\image_1629191478549225954237221236760.jpg - Bitmap [1800x1800, 24 bit, JPG]",
+              "RelativeToolTip": "Images\\UngVien\\image_1629191478549225954237221236760.jpg - Bitmap [1800x1800, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:05:10.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Logo.png - PNG [436x439, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Images\\UngVien\\Logo.png",
+              "RelativeDocumentMoniker": "Images\\UngVien\\Logo.png",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Images\\UngVien\\Logo.png - PNG [436x439, 32 bit, PNG]",
+              "RelativeToolTip": "Images\\UngVien\\Logo.png - PNG [436x439, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:05:11.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "bg-seccity220613511.jpg - Bitmap [1920x784, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Images\\NhaTuyenDung\\bg-seccity220613511.jpg",
+              "RelativeDocumentMoniker": "Images\\NhaTuyenDung\\bg-seccity220613511.jpg",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Images\\NhaTuyenDung\\bg-seccity220613511.jpg - Bitmap [1920x784, 24 bit, JPG]",
+              "RelativeToolTip": "Images\\NhaTuyenDung\\bg-seccity220613511.jpg - Bitmap [1920x784, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:05:39.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "logo223825242.png - PNG [147x85, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Images\\NhaTuyenDung\\logo223825242.png",
+              "RelativeDocumentMoniker": "Images\\NhaTuyenDung\\logo223825242.png",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Images\\NhaTuyenDung\\logo223825242.png - PNG [147x85, 32 bit, PNG]",
+              "RelativeToolTip": "Images\\NhaTuyenDung\\logo223825242.png - PNG [147x85, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-02-17T07:05:35.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "favicon.ico - Icon [256x166, 32 bit, BMP]",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\favicon.ico",
+              "RelativeDocumentMoniker": "favicon.ico",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\favicon.ico - Icon [256x166, 32 bit, BMP]",
+              "RelativeToolTip": "favicon.ico - Icon [256x166, 32 bit, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2025-02-05T08:15:02.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AQIAACoAAAAAAAAAAAApwEUAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-01-22T23:20:52.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_SidebarMenu.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\Shared\\_SidebarMenu.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_SidebarMenu.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\Shared\\_SidebarMenu.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_SidebarMenu.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAIBJwB8AAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:49:16.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\User\\Create.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\User\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:47:05.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\User\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\User\\Edit.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\User\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\User\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:47:04.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RoleAssign.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\User\\RoleAssign.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\User\\RoleAssign.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\User\\RoleAssign.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\User\\RoleAssign.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:47:01.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Login\\Index.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:49:08.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAB8AAAAAAAAAAEBVwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:49:13.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\User\\Index.cshtml",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:46:29.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_LayoutMain.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\Shared\\_LayoutMain.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LayoutMain.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\Shared\\_LayoutMain.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LayoutMain.cshtml",
+              "ViewState": "AQIAAGAAAAAAAAAAAOBvwE0AAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-23T00:00:28.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAJ0AAAAAAAAAAEBVwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:22:48.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ungVienController.js",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Admin\\js\\ungVienController.js",
+              "RelativeDocumentMoniker": "Assets\\Admin\\js\\ungVienController.js",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Admin\\js\\ungVienController.js",
+              "RelativeToolTip": "Assets\\Admin\\js\\ungVienController.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-02-05T16:33:21.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UngVienController.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Controllers\\UngVienController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\UngVienController.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Controllers\\UngVienController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\UngVienController.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAowFIAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T16:29:21.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\UngVien\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\UngVien\\Detail.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\UngVien\\Detail.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\UngVien\\Detail.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAAEAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:23:52.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\UngVien\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\UngVien\\Index.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\UngVien\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\UngVien\\Index.cshtml",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAADoAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:23:14.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\UserController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T16:41:34.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\UngVien\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\UngVien\\Create.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\Admin\\Views\\UngVien\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\UngVien\\Create.cshtml",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T16:22:59.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAAwE8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T06:54:09.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewLogin.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\Home\\_ViewLogin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\_ViewLogin.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\Home\\_ViewLogin.cshtml",
+              "RelativeToolTip": "Views\\Home\\_ViewLogin.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T04:04:54.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ViewSearch.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\Home\\_ViewSearch.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\_ViewSearch.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\Home\\_ViewSearch.cshtml",
+              "RelativeToolTip": "Views\\Home\\_ViewSearch.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAB3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-23T17:50:06.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAIBZwB8AAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-22T23:50:52.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "home.css",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\css\\home.css",
+              "RelativeDocumentMoniker": "Assets\\Client\\css\\home.css",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\css\\home.css",
+              "RelativeToolTip": "Assets\\Client\\css\\home.css",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAABwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-23T00:00:41.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "response.css",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\css\\response.css",
+              "RelativeDocumentMoniker": "Assets\\Client\\css\\response.css",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\css\\response.css",
+              "RelativeToolTip": "Assets\\Client\\css\\response.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAE4AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-23T17:15:42.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\Recruitment\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Recruitment\\Index.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\Recruitment\\Index.cshtml",
+              "RelativeToolTip": "Views\\Recruitment\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-05T08:35:05.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Info.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\Home\\Info.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Info.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\Home\\Info.cshtml",
+              "RelativeToolTip": "Views\\Home\\Info.cshtml",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-23T17:49:58.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\Web.config",
+              "RelativeDocumentMoniker": "Views\\Web.config",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\Web.config",
+              "RelativeToolTip": "Views\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-02-05T08:15:04.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\UngTuyen\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\UngTuyen\\Index.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\UngTuyen\\Index.cshtml",
+              "RelativeToolTip": "Views\\UngTuyen\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-23T00:36:49.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TinTuyenDungVmDetail.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVmDetail.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVmDetail.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVmDetail.cs",
+              "RelativeToolTip": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVmDetail.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAmwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T15:08:35.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\BundleConfig.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "App_Start\\BundleConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T06:53:18.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\FilterConfig.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "App_Start\\FilterConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T06:53:21.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T06:53:23.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TinTuyenDungVm.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVm.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVm.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVm.cs",
+              "RelativeToolTip": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T15:08:43.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "TinTuyenDungSearch.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungSearch.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungSearch.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungSearch.cs",
+              "RelativeToolTip": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungSearch.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T15:08:31.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "TinTuyenDungVmHome.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVmHome.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVmHome.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVmHome.cs",
+              "RelativeToolTip": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungVmHome.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T15:08:53.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TinTuyenDungLuu.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungLuu.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungLuu.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungLuu.cs",
+              "RelativeToolTip": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungLuu.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T15:08:28.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "TinTuyenDungEdit.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungEdit.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungEdit.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungEdit.cs",
+              "RelativeToolTip": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungEdit.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAswAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T15:07:37.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "bootstrap-theme.css.map",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Content\\bootstrap-theme.css.map",
+              "RelativeDocumentMoniker": "Content\\bootstrap-theme.css.map",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Content\\bootstrap-theme.css.map",
+              "RelativeToolTip": "Content\\bootstrap-theme.css.map",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-01-24T04:49:03.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "TinTuyenDungDao.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Models\\Dao\\TinTuyenDungDao.cs",
+              "RelativeDocumentMoniker": "Models\\Dao\\TinTuyenDungDao.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Models\\Dao\\TinTuyenDungDao.cs",
+              "RelativeToolTip": "Models\\Dao\\TinTuyenDungDao.cs",
+              "ViewState": "AQIAAPgBAAAAAAAAAAAQwOgBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T17:56:29.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "TinTuyenDungCreate.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungCreate.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungCreate.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Models\\ViewModels\\TinTuyenDung\\TinTuyenDungCreate.cs",
+              "RelativeToolTip": "Models\\ViewModels\\TinTuyenDung\\TinTuyenDungCreate.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T17:57:36.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "hoso.css",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\css\\hoso.css",
+              "RelativeDocumentMoniker": "Assets\\Client\\css\\hoso.css",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\css\\hoso.css",
+              "RelativeToolTip": "Assets\\Client\\css\\hoso.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-24T04:06:06.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\NhaTuyenDung\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\NhaTuyenDung\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\NhaTuyenDung\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "Areas\\NhaTuyenDung\\Views\\Login\\Index.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T04:29:07.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "nhatuyendung.css",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\css\\nhatuyendung.css",
+              "RelativeDocumentMoniker": "Assets\\Client\\css\\nhatuyendung.css",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\css\\nhatuyendung.css",
+              "RelativeToolTip": "Assets\\Client\\css\\nhatuyendung.css",
+              "ViewState": "AQIAABcAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-24T04:30:04.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "_LayoutAccount.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\NhaTuyenDung\\Views\\Shared\\_LayoutAccount.cshtml",
+              "RelativeDocumentMoniker": "Areas\\NhaTuyenDung\\Views\\Shared\\_LayoutAccount.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\NhaTuyenDung\\Views\\Shared\\_LayoutAccount.cshtml",
+              "RelativeToolTip": "Areas\\NhaTuyenDung\\Views\\Shared\\_LayoutAccount.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T04:35:38.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\NhaTuyenDung\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\NhaTuyenDung\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\NhaTuyenDung\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\NhaTuyenDung\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T17:53:32.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TinTuyenDungController.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\NhaTuyenDung\\Controllers\\TinTuyenDungController.cs",
+              "RelativeDocumentMoniker": "Areas\\NhaTuyenDung\\Controllers\\TinTuyenDungController.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\NhaTuyenDung\\Controllers\\TinTuyenDungController.cs",
+              "RelativeToolTip": "Areas\\NhaTuyenDung\\Controllers\\TinTuyenDungController.cs",
+              "ViewState": "AQIAADEAAAAAAAAAAAA+wFQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T17:53:38.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Areas\\NhaTuyenDung\\Views\\TinTuyenDung\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\NhaTuyenDung\\Views\\TinTuyenDung\\Create.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Areas\\NhaTuyenDung\\Views\\TinTuyenDung\\Create.cshtml",
+              "RelativeToolTip": "Areas\\NhaTuyenDung\\Views\\TinTuyenDung\\Create.cshtml",
+              "ViewState": "AQIAAFUAAAAAAAAAAAAwwJkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-23T17:52:23.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\Home\\Search.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Search.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\Home\\Search.cshtml",
+              "RelativeToolTip": "Views\\Home\\Search.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAIBpwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-23T17:48:25.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "BaiVietDao.cs",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Models\\Dao\\BaiVietDao.cs",
+              "RelativeDocumentMoniker": "Models\\Dao\\BaiVietDao.cs",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Models\\Dao\\BaiVietDao.cs",
+              "RelativeToolTip": "Models\\Dao\\BaiVietDao.cs",
+              "ViewState": "AQIAADYAAAAAAAAAAAAmwEwAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T00:52:22.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "dangnhap.css",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\css\\dangnhap.css",
+              "RelativeDocumentMoniker": "Assets\\Client\\css\\dangnhap.css",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Assets\\Client\\css\\dangnhap.css",
+              "RelativeToolTip": "Assets\\Client\\css\\dangnhap.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-23T00:22:56.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Site.css",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Content\\Site.css",
+              "RelativeDocumentMoniker": "Content\\Site.css",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Content\\Site.css",
+              "RelativeToolTip": "Content\\Site.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-23T00:22:36.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\Employer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employer\\Index.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\Employer\\Index.cshtml",
+              "RelativeToolTip": "Views\\Employer\\Index.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-22T23:51:09.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\D_job\\TuyenDungCNTT\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\D_job\\TuyenDungCNTT\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-23T00:36:45.71Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
